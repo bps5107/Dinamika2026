@@ -1,0 +1,32 @@
+[
+  {
+    "istilah": "PDRB",
+    "kepanjangan": "Produk Domestik Regional Bruto",
+    "definisi": "PDRB adalah jumlah nilai tambah atas barang dan jasa yang dihasilkan oleh berbagai unit produksi di wilayah suatu negara dalam jangka waktu tertentu (biasanya satu tahun)."
+  },
+  {
+    "istilah": "TPAK",
+    "kepanjangan": "Tingkat Partisipasi Angkatan Kerja",
+    "definisi": "Tingkat Partisipasi Angkatan Kerja (TPAK) adalah persentase banyaknya angkatan kerja terhadap banyaknya penduduk usia kerja"
+  },
+  {
+    "istilah": "TPT/ Persentase Pengangguran",
+    "kepanjangan": "Tingkat Pengangguran Terbuka",
+    "definisi": "TPT adalah persentase jumlah pengangguran terhadap jumlah angkatan kerja."
+  },
+  {
+    "istilah": "Persentase Penduduk Miskin",
+    "kepanjangan": "",
+    "definisi": "Persentase Penduduk Miskin/Head Count Index (HCI-P0) adalah persentase penduduk yang berada dibawah Garis Kemiskinan (GK)."
+  },
+  {
+    "istilah": "Rasio Gini",
+    "kepanjangan": "",
+    "definisi": "Gini Ratio adalah ukuran menggambarkan pemerataan dan ketimpangan secara keseluruhan, mulai dari pendapatan hingga distribusi. Rentang skor 0 - 1. Indeks 0 menunjukan pemerataan total, sedangkan 1 terjadi ketidak merataan atau ketimpangan sama sekali."
+  },
+  {
+    "istilah": "IPM",
+    "kepanjangan": "Indeks Pembangunan Manusia",
+    "definisi": "Indeks Pembangunan Manusia (IPM) merupakan indeks komposit yang mengukur pembangunan manusia berdasarkan empat indikator, yaitu umur harapan hidup saat lahir, harapan lama sekolah, rata-rata lama sekolah, dan pengeluaran per kapita."
+  }
+]
